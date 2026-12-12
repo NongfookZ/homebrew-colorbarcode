@@ -1,6 +1,6 @@
 cask "color-barcode" do
-  version "1.1.0"
-  sha256 "08a4b35408c4260f62cd63e47153ddb2bfd7a3d9f250ad8efee9fcfd3136e5de"
+  version "1.2.0"
+  sha256 "fb429c7bcfe94d5b1398b6c073da4aaafc387aa2644ffd5a3f2151df3d6f2f1e"
 
   url "https://github.com/NongfookZ/homebrew-colorbarcode/releases/download/v#{version}/Color-Barcode-#{version}.dmg"
   name "Color Barcode"
