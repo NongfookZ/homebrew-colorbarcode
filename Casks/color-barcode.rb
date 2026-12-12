@@ -7,13 +7,13 @@ cask "color-barcode" do
   desc "Turn a whole film into a colour barcode and poster"
   homepage "https://github.com/NongfookZ/homebrew-colorbarcode"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Color Barcode.app"
 
   # The app is ad-hoc signed (no Apple Developer ID), so clear the quarantine flag
   # to avoid the "unidentified developer" prompt on first launch.
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/Color Barcode.app"],
                    must_succeed: false
